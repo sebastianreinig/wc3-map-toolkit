@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wc3-map-toolkit"
+version = "0.1.0"
+description = "Command line tools for Warcraft III map authors: SLK tables, MPQ archives, replays, JASS scripts"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sebastian Reinig" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Games/Entertainment :: Real Time Strategy",
+]
+
+[project.scripts]
+wc3toolkit = "wc3toolkit.cli:main"
+
+[tool.setuptools]
+packages = ["wc3toolkit"]

@@ -1,0 +1,25 @@
+# Local tool installs (pjass, common.j, Blizzard.j) from scripts/setup_pjass.sh
+tools/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Game files: never commit maps, replays or Blizzard script headers
+*.w3x
+*.w3m
+*.w3g
+common.j
+Blizzard.j
+blizzard.j
+
+# Default output of 'mpq extract'
+extracted/
+
+# OS
+.DS_Store
+Thumbs.db
